@@ -53,6 +53,3 @@ export class ScreenObserver {
     }
 }
 
-git remote add origin https://github.com/grimaldojunior0413-cloud/tamagotchi.git
-git branch -M main
-git push -u origin main
