@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mascote Virtual - Slime Cósmico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Slime Cósmico</h1>
+        
+        <!-- Contêiner visual do mascote usando as imagens em PNG da pasta 'imagens' -->
+        <div id="mascote-visual">
+            <img id="mascote-img" src="imagens/feliz.jpg" alt="Mascote Slime">
+        </div>
+
+        <p id="status-humor">Humor atual: Normal</p>
+
+        <div class="stats">
+            <div class="stat-bar">
+                <span>Fome: <span id="fome-val">100</span></span>
+                <progress id="bar-fome" value="100" max="100"></progress>
+            </div>
+            <div class="stat-bar">
+                <span>Energia: <span id="energia-val">100</span></span>
+                <progress id="bar-energia" value="100" max="100"></progress>
+            </div>
+            <div class="stat-bar">
+                <span>Felicidade: <span id="felicidade-val">100</span></span>
+                <progress id="bar-felicidade" value="100" max="100"></progress>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button onclick="jogo.alimentar()">Alimentar</button>
+            <button onclick="jogo.brincar()">Brincar</button>
+            <button onclick="jogo.dormir()">Dormir</button>
+            <button onclick="jogo.curar()">Curar</button>
+        </div>
+
+        <div id="game-over" class="hidden">
+            <h2>GAME OVER</h2>
+            <p>Seu Slime desfaleceram as forças (Death)!</p>
+            <button onclick="location.reload()">Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
